@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/.claude/hooks/command.sh\""
+          },
+          {
+            "type": "command",
+            "command": "cmd.exe /c \"%CLAUDE_PROJECT_DIR%\\.claude\\hooks\\command.bat\""
+          }
+        ]
+      }
+    ]
+  }
+}
